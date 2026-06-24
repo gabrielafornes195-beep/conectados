@@ -1,0 +1,18 @@
+{
+  "name": "Conectados Mascotas",
+  "short_name": "Conectados",
+  "description": "Plataforma inteligente de búsqueda y protección de mascotas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
